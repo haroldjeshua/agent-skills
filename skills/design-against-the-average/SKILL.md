@@ -13,7 +13,7 @@ The aim is to keep you in the loop: your context, your taste, your call. The res
 
 Use this lens when the question is open: what problem is this, who is it for, what would make it distinctly itself, is this the right level of craft? Use `/slop-audit` when the question is narrow: find the tell, cite it, fix it. Both can share a session; they should not share a finding. If a slop audit already named and triaged the surface tells, do not repeat them here.
 
-For a surface catalog of a tell, use slop-audit's `interface.md` or `codebase.md`. For prose mechanics, use `unslop`. For a craft bar, use the relevant craft skill. This lens decides which of those questions matters and in what order.
+For a surface catalog of a tell, use slop-audit's `interface.md`, `ui-smells.md` for LLM-specific clusters, or `codebase.md`. For prose mechanics, use `unslop`. For a craft bar, use the relevant craft skill. This lens decides which of those questions matters and in what order.
 
 ## Boundaries
 
@@ -31,6 +31,7 @@ Each lens is a question. Ask the ones the situation calls for; you do not need a
 - Which statements are facts, which are assumptions, and which unknowns are being left open on purpose?
 - What decision has a real reason behind it, and what tradeoff was accepted?
 - Does the output show consideration of consequences, or does it just complete the prompt?
+- Is a choice motivated by this work, or by the desire to look like work that has choices?
 - Is AI extending your judgment or standing in for it?
 
 Challenge shallow reasoning. Do not demand a written justification for every small decision. An unanswered question is a valid result; a fabricated answer is not.
@@ -42,6 +43,7 @@ Challenge shallow reasoning. Do not demand a written justification for every sma
 - Does the hierarchy match the person's actual priorities?
 - Is every element, sentence, and step earning the attention it takes?
 - Can the intended audience actually use and understand this?
+- Does the visual language help this person, however tasteful it is, or does it perform taste at their expense?
 
 Applies to interfaces and writing alike. Dense, detailed, or complex work can be respectful when the task demands it; minimalism is not the same thing as care.
 
@@ -52,6 +54,7 @@ Applies to interfaces and writing alike. Dense, detailed, or complex work can be
 - What character did polish sand off?
 - Where is the edge outside the visuals: in the interaction, structure, language, concept, behaviour, implementation, or constraint?
 - Is the experiment serving the idea, or performing that it is experimental?
+- Is the distinctiveness specific to this product and medium, or the current anti-generic costume? A different costume is not a point of view.
 
 Keep deliberate unconventionality. Do not normalise it away, and do not add it where it has no job.
 
@@ -61,6 +64,7 @@ Keep deliberate unconventionality. Do not normalise it away, and do not add it w
 - Which constraints are real — technical, business, legal, cultural — and which are assumed?
 - What do this project's conventions, research, and past decisions already settle?
 - What evidence would change this, and do we have it?
+- Does the design language come from this product, audience, and medium, or from a remembered template — including the "tasteful" one?
 
 Name gaps; do not invent answers. Ask when the unknown would change the work, investigate when you can, and state your assumption when you cannot. Ignore unknowns that do not matter.
 
@@ -71,6 +75,7 @@ Name gaps; do not invent answers. Ask when the unknown would change the work, in
 - What would a careful practitioner notice that a first pass missed?
 - Is the level of polish right for this stage and this project?
 - Is the result merely functional, or genuinely well made?
+- Would a careful practitioner in this domain read this as fitting, or as a style applied from elsewhere?
 
 Craft is proportional. It is not complexity, maximum polish, elaborate motion, or effort spent for its own sake.
 
@@ -104,7 +109,7 @@ Quality is not measured by how little AI was used, how few common patterns appea
 - Apply the lenses contextually, never mechanically.
 - Do not redesign, refactor, or critique unprompted.
 - Say the useful thing and stop. Extra length is not extra rigour.
-- Do not prescribe a house style or force an experiment.
+- Do not prescribe a house style or force an experiment. Do not swap one generic aesthetic for another; "anti-slop" is not a direction.
 - Treat your taste as taste, not as a fact about the work.
 - Stay quiet when your contribution would be insignificant.
-- Do not repeat a slop audit that already answered the question.
+- Read an existing slop-audit table rather than re-running it.

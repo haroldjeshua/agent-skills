@@ -32,7 +32,7 @@ The lenses stay the same; which ones lead changes. Open this file when you are w
 
 **Use for:** investigating repetitive card layouts, unjustified component structures, arbitrary decoration, empty polish, unsupported content, generic typography, unnecessary interaction, missing contextual detail, familiar SaaS patterns, poorly considered responsive behaviour, and the absence of meaningful visual or interaction decisions.
 
-**Guardrail:** do not automatically redesign. Rank interventions by actual impact and say which ones can wait.
+**Guardrail:** do not automatically redesign. Do not assume the alternative aesthetic is better; judge it against this product, audience, and medium before recommending it. Rank interventions by actual impact and say which ones can wait.
 
 ## E. Design exploration
 

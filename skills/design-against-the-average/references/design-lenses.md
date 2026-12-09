@@ -2,9 +2,11 @@
 
 A signal is a question worth asking, not a banned ingredient. One instance usually means nothing; a cluster in the same view is a reason to look harder. Read every entry against the context, audience, intent, and constraints of the work. A signal that survives that reading is a finding. One that does not is taste, and gets dropped.
 
-Use the five lenses in [SKILL.md](../SKILL.md) to decide which signals matter. When you need a named tell with evidence, severity, and a fix, reach for `/slop-audit`; its interface reference carries the fuller catalog for surface patterns. This library is shorter on purpose: it tells you what to notice and what to ask.
+Use the five lenses in [SKILL.md](../SKILL.md) to decide which signals matter. When you need a named tell with evidence, severity, and a fix, reach for `/slop-audit`; its `interface.md` and `ui-smells.md` carry the fuller catalog for surface patterns. This library is shorter on purpose: it tells you what to notice and what to ask.
 
 `Edges` and `Craft` entries are where distinctiveness lives. `Respect` and `Context` decide whether a familiar pattern is actually wrong here. `Thinking` decides whether any of it deserves changing at all.
+
+Which product, audience, medium, and identity does the design language belong to? Let the five lenses answer; for the named surface cues, see the eighth entry in `slop-audit`'s `ui-smells.md`. This is a judgment, not a list of banned cues.
 
 ## Visual signals
 
@@ -189,7 +191,7 @@ Use the five lenses in [SKILL.md](../SKILL.md) to decide which signals matter. W
 ## Rules for using this library
 
 - Presence is not a verdict. A gradient, a badge, or a metaphor is a reason to ask, not a fault to record.
-- This is not a blacklist. Context, audience, intent, and constraints decide; a ban on patterns would be the same failure in reverse.
+- This is not a blacklist. Context, audience, intent, and constraints decide; a ban on patterns would be the same failure in reverse. If a choice would fit an unrelated product in a different domain, send it back to lens 04.
 - Prioritise impact over count. One misplaced hierarchy outranks twelve tasteful pills.
 - Preserve what works. Do not rewrite a piece because everything is technically improvable.
 - Look for clusters. A single eyebrow is a choice; an eyebrow above every heading is a system.

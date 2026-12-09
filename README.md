@@ -34,6 +34,7 @@ skills/
 │   ├── SKILL.md
 │   └── references/
 │       ├── interface.md
+│       ├── ui-smells.md
 │       └── codebase.md
 └── design-against-the-average/
     ├── SKILL.md

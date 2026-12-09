@@ -9,7 +9,7 @@ A slop audit finds the places where a choice was made by default rather than by 
 
 ## Branches
 
-- **Interface**: type, emphasis, color, composition, motion, product copy. See [references/interface.md](references/interface.md).
+- **Interface**: type, emphasis, color, composition, motion, product copy. See [references/interface.md](references/interface.md) and [references/ui-smells.md](references/ui-smells.md), the catalog of LLM-specific UI smells.
 - **Codebase**: coupling, structure, state, boundaries. See [references/codebase.md](references/codebase.md).
 - **Both**, when the request spans design and code. Run the interface pass first, then the codebase pass.
 
@@ -19,7 +19,7 @@ A slop audit finds the places where a choice was made by default rather than by 
    Name the surface under review. Walk it once without judging. Record a file and line, a selector, a component name, or a screenshot region for every candidate. Completion: every candidate has a location.
 
 2. **Name the tell.**
-   Use the catalog. A tell is a pattern, not a single element: "three 12px uppercase eyebrows above three headings" beats "uses uppercase". Completion: every candidate maps to a named tell or is set aside as taste.
+   Use the catalog: `references/interface.md` for general tells, `references/ui-smells.md` for LLM-specific clusters, `references/codebase.md` for code. Apply the exceptions recorded with each entry before reporting. A tell is a pattern, not a single element: "three 12px uppercase eyebrows above three headings" beats "uses uppercase". Completion: every candidate maps to a named tell or is set aside as taste.
 
 3. **Triage.**
    Mark each finding High, Medium, or Low.
@@ -33,7 +33,7 @@ A slop audit finds the places where a choice was made by default rather than by 
    Use one table: `Location | Tell | Evidence | Fix`. Group by branch, then severity, highest first. Each row names one fix. Omit taste. If a suspected tell survives triage, say why it stays: "kept: the accent bar encodes status."
 
 5. **Fix only when asked.**
-   Apply fixes in the project's existing system: its tokens, components, type scale, and folder conventions. Do not introduce a second styling or architecture approach to remove slop. When a fix crosses into prose, use `unslop`. When it crosses into craft values, use `better-ui`, `better-typography`, or `baseline-ui`. When it crosses into motion, use `review-animations` or `animation-polish`. When it crosses into module shape, use `codebase-design`. Report applied fixes as Before/After rows, following the craft skill you used.
+   Apply fixes in the project's existing system: its tokens, components, type scale, and folder conventions. Do not introduce a second styling or architecture approach to remove slop. When a fix crosses into prose, use `unslop`. When it crosses into craft values, use `better-ui`, `better-typography`, `baseline-ui`, or `surface-consistency` for nested radii and accent rails. When it crosses into motion, use `review-animations` or `animation-polish`. When it crosses into module shape, use `codebase-design`. Report applied fixes as Before/After rows, following the craft skill you used.
 
 6. **Re-audit.**
    Re-run the catalog on the changed surface. A tell is closed when the evidence is gone, not when the row is marked done. Completion: every reported tell is fixed, explicitly deferred, or reclassified with a reason.
@@ -46,6 +46,8 @@ A slop audit finds the places where a choice was made by default rather than by 
 - **Reflex type**: Instrument Serif italic, Space Grotesk, or Bricolage Grotesque chosen because they look "designed", often with a warm cream ground and a serif-italic accent word.
 - **Effect stacking**: a bordered card inside a bordered card, with a shadow, a translucent overlay, and a divider.
 - **Eyebrow and numbering chrome**: `01 / FOUNDATION`, small caps above every heading, breadcrumbs that no one navigates.
+- **Context leakage**: copy that explains the build stack, the prompt, or the server's state instead of the person's task.
+- **Fake telemetry**: pulsing dots and `ACTIVE` / `VERIFIED` / `LIVE` badges on states that never change.
 - **Decoration with no job**: purple gradients, glow, colorful left rails, middle-dot rhythm strings, charts with more marks than questions.
 - **Type scale sprawl**: six sizes, three weights, and 11px captions.
 - **Motion everywhere**: every section fades up on scroll, easing that starts slow, exits that fight the enter.
@@ -75,4 +77,4 @@ Reject these unless repetition or context makes them a tell:
 
 ## What this skill is not
 
-Not a style police. Not a ban list. Not a replacement for `unslop` (prose), `better-ui` and `better-typography` (craft values), `review-animations` (motion), or `codebase-design` (module shape). It is the audit lens that decides which of those to reach for.
+Not a style police. Not a ban list. The UI smell catalog is a diagnostic aid, not a palette or a set of prohibitions; its exceptions are part of each entry. Not a replacement for `unslop` (prose), `better-ui` and `better-typography` (craft values), `review-animations` (motion), or `codebase-design` (module shape). It is the audit lens that decides which of those to reach for.
